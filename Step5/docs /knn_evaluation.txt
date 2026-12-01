@@ -1,1 +1,26 @@
 
+KNN MODEL EVALUATION
+==================================================
+
+Accuracy: 0.5208 (52.08%)
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       Apple       0.44      0.67      0.53        12
+      Banana       0.56      0.42      0.48        12
+ Pomegranate       0.44      0.58      0.50        12
+  Watermelon       1.00      0.42      0.59        12
+
+    accuracy                           0.52        48
+   macro avg       0.61      0.52      0.52        48
+weighted avg       0.61      0.52      0.52        48
+
+Confusion Matrix:
+[[8 1 3 0]
+ [3 5 4 0]
+ [4 1 7 0]
+ [3 2 2 5]]
+
+Class order:
+Apple, Banana, Pomegranate, Watermelon
